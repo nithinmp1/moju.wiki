@@ -3,8 +3,7 @@
 # **Testimonials**
 To edit the testimonials displayed on the website, follow these steps:
 ![testmonials-1](https://github.com/user-attachments/assets/50211772-b24d-44a1-bedb-6a03988c3078)
-
-![image](https://github.com/user-attachments/assets/f17ffdc9-c6e6-4762-a6df-b41f724b54a3)
+![testmonials-2](https://github.com/user-attachments/assets/671502a9-f8d0-4606-a193-fad995093cb2)
 
 ### 1. Accessing the Testimonials Section
 - Navigate to the CMS panel by click on CMS tab.
