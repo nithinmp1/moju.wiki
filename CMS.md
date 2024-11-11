@@ -2,11 +2,13 @@
 
 # **Testimonials**
 To edit the testimonials displayed on the website, follow these steps:
+![testmonials-1](https://github.com/user-attachments/assets/50211772-b24d-44a1-bedb-6a03988c3078)
+
+![image](https://github.com/user-attachments/assets/f17ffdc9-c6e6-4762-a6df-b41f724b54a3)
 
 ### 1. Accessing the Testimonials Section
 - Navigate to the CMS panel by click on CMS tab.
-![image](https://github.com/user-attachments/assets/1c86bbe0-4c70-49fa-b5a1-594177896eb1)
-![image](https://github.com/user-attachments/assets/c14d05d7-3a85-416d-adf0-035e4033dba3)
+
 
 - Select the **Testimonials** tab. Here, you will find the three testimonials currently featured in the testimonials section on the homepage. These testimonials include:
   - **Customer Name**
