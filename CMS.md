@@ -4,7 +4,10 @@
 To edit the testimonials displayed on the website, follow these steps:
 
 ### 1. Accessing the Testimonials Section
-- Navigate to the CMS panel using the following link: [https://moju.ae/cms](https://moju.ae/cms).
+- Navigate to the CMS panel by click on CMS tab.
+![image](https://github.com/user-attachments/assets/1c86bbe0-4c70-49fa-b5a1-594177896eb1)
+![image](https://github.com/user-attachments/assets/c14d05d7-3a85-416d-adf0-035e4033dba3)
+
 - Select the **Testimonials** tab. Here, you will find the three testimonials currently featured in the testimonials section on the homepage. These testimonials include:
   - **Customer Name**
   - **Customer Review** about their booking experience
