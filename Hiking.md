@@ -2,6 +2,8 @@
 
 The **Hiking Services** section in the CMS allows you to create, edit, delete, activate, and manage the visibility of hiking services. Below are detailed instructions for each action:
 
+Link : /hiking-list.html
+
 ### 1. Creating a New Hiking Service
 - Navigate to the **Hiking Services** section in the CMS.
 - Click on the **Add New Hiking Service** button.
