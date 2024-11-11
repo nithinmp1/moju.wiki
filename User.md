@@ -1,6 +1,6 @@
 **Managing Users in the CMS**
 
-The **User** tab in the CMS allows for adding and editing user information, although system access for these users is currently not enabled as it is planned for future development. Below is a guide on how to navigate this section:
+The **User** tab allows for adding and editing user information, although system access for these users is currently not enabled as it is planned for future development. Below is a guide on how to navigate this section:
 
 ### 1. Adding a New User
 - Navigate to the **User** tab in the CMS.
